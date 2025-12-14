@@ -1,0 +1,12 @@
+{
+  "name": "avif-assetgraph-repro",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for assetgraph AVIF support issue #1140",
+  "type": "module",
+  "scripts": {
+    "reproduce": "node reproduce.mjs"
+  },
+  "dependencies": {
+    "subfont": "^7.2.1"
+  }
+}
